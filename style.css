@@ -1,0 +1,79 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #4db6ac, #00796b);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #004d40;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+h2 {
+    text-align: center;
+    color: #ffeb3b;
+}
+
+.row {
+    display: flex;
+    gap: 15px; /* inputlar orasidagi masofa keng */
+    margin-bottom: 6px;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+select, input[type=date], .innerRow input[type=text], .innerRow input[type=number] {
+    width: auto; /* uzun emas, faqat keraklicha */
+    min-width: 80px; /* kichik inputlar uchun */
+    padding: 6px 8px;
+    border-radius: 8px; /* qirralar yumaloq */
+    border: none;
+}
+
+button {
+    padding: 6px 8px;
+    border-radius: 8px; /* tugmalar ham yumaloq qirralar */
+    border: none;
+    background-color: #ffeb3b;
+    color: #004d40;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #fbc02d;
+}
+
+.innerRow {
+    display: flex;
+    gap: 12px; /* ichki qatorlarda ham keng masofa */
+    align-items: center;
+}
+
+.innerRow input[type=number] {
+    width: 60px; /* kichikroq inputlar */
+}
+
+.innerRowGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px; /* ichki qatorlar orasidagi masofa keng */
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.deleteBtn {
+    background-color: #e53935;
+    color: white;
+    border-radius: 8px; /* o'chirish tugmasi ham yumaloq */
+}
+
+.deleteBtn:hover {
+    background-color: #b71c1c;
+}
